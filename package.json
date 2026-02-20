@@ -1,0 +1,19 @@
+{
+  "name": "viral-reel-writer",
+  "version": "1.0.0",
+  "description": "Viral Reel Script Writer – turn boring topics into viral 30-second reel scripts using AI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.82.0"
+  },
+  "keywords": ["reel", "script", "viral", "openai", "instagram"],
+  "license": "MIT"
+}
